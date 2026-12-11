@@ -6,6 +6,7 @@
 *.pem
 *.key
 
+
 # Logs and runtime artifacts
 
 *.log 
@@ -20,3 +21,4 @@ __pycache/
 Thumbs.db
 
 
+debug.conf
