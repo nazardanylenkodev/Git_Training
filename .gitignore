@@ -1,0 +1,22 @@
+# Secrets and environment variables
+
+
+.env 
+*.env
+*.pem
+*.key
+
+# Logs and runtime artifacts
+
+*.log 
+
+#
+
+#Local environments and os metadata
+
+.venv/
+__pycache/
+.DS_Store
+Thumbs.db
+
+
